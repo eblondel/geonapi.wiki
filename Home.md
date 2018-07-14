@@ -1,4 +1,4 @@
-# geosapi - R Interface to GeoNetwork API
+# geonapi - R Interface to GeoNetwork API
 
 
 R Interface to GeoNetwork API – Allows to perform programmatically from R CRUD operations (Create, Read, Update, Delete)  on GeoNetwork metadata.
@@ -30,7 +30,7 @@ If you wish to sponsor geonapi, do not hesitate to [contact me](mailto:emmanuel.
 ### 1. Overview and vision
 ***
 
-Until now, equivalent tools were existing for other programming languages (e.g. Java, Python) but not in R. [geosapi](https//github.com/eblondel/geosapi) intends to provide R native interface to the Geonetwork API, in order to facilitate publication of geographic metadata resources from R to [GeoNetwork](https://geonetwork-opensource.org/).
+Until now, equivalent tools were existing for other programming languages (e.g. Java, Python) but not in R. [geonapi](https//github.com/eblondel/geonapi) intends to provide R native interface to the Geonetwork API, in order to facilitate publication of geographic metadata resources from R to [GeoNetwork](https://geonetwork-opensource.org/).
 
 <a name="package_status"/>
 
@@ -61,7 +61,7 @@ If you use ``geonapi``, i would be very grateful if you can add a citation in yo
 
 <a name="install_guide"/>
 
-#### 4.1 How to install geosapi in R
+#### 4.1 How to install geonapi in R
 
 The package can be installed from CRAN:
 ```R
