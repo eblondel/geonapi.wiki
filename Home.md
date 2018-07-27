@@ -19,8 +19,8 @@ If you wish to sponsor geonapi, do not hesitate to [contact me](mailto:emmanuel.
 &nbsp;&nbsp;&nbsp;[4.1 Installation](#install_guide)<br/>
 &nbsp;&nbsp;&nbsp;[4.2 Connect to GeoNetwork API](#GNManager)<br/>
 &nbsp;&nbsp;&nbsp;[**4.3 Metadata operations**](#Metadata-operations)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1 Create metadata record``](#Metadata-create)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.2 Read a metadata record``](#Metadata-read)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1 Create metadata record](#Metadata-create)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.2 Read a metadata record](#Metadata-read)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.3 Update a metadata record](#Metadata-update)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.4 Delete a metadata record](#Metadata-delete)<br/>
 [**5. Issue reporting**](#package_issues)<br/>
