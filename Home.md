@@ -37,7 +37,7 @@ Until now, equivalent tools were existing for other programming languages (e.g. 
 ### 2. Development status
 ***
 
-The ``geonapi`` package currently supports the GeoNetwork legacy API, covering key versions of Geonetwork, including ``2.6.x``, ``2.10.x``, ``3.0.x``, ``3.2.x``, and the latest ``3.4.x`` serie.
+The ``geonapi`` package currently supports the GeoNetwork legacy API, covering key versions of Geonetwork, including ``2.6.x``, ``2.10.x``, ``3.0.x``, ``3.2.x``, ``3.4.x``, ``3.6.x`` and ``3.8.x`` series.
 
 The new Geonetwork REST API (Beta) is not supported yet.
 
@@ -87,7 +87,7 @@ The main entry point of ``geonapi`` is the ``GNManager``. To configure it, enter
 ```R
 GN <- GNManager$new(
     url = "http://localhost:8080/geonetwork", #base URL of the Geonetwork
-    version = "3.0.0",
+    version = "3.6.0",
     user = "admin", pwd = "geonetwork", #credentials (ignore if you want to connect as anonymous user for metadata reading)
     logger = NULL
 )
