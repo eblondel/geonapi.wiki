@@ -52,7 +52,7 @@ The new Geonetwork REST API (Beta) is not supported yet.
 
 Package distributed under MIT license.
 
-If you use ``geonapi``, i would be very grateful if you can add a citation in your published work. By citing ``geonapi``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. You can get the preferred citation by running ```citation("geonapi)``` in R.
+If you use ``geonapi``, i would be very grateful if you can add a citation in your published work. By citing ``geonapi``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. You can get the preferred citationplease use the citation provided at this link [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1345012.svg)](https://doi.org/10.5281/zenodo.1345012) 
 
 <a name="user_guide"/>
 
