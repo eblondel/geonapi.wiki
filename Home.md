@@ -6,7 +6,12 @@ R Interface to GeoNetwork API – Allows to perform programmatically from R CRUD
 
 ***
 
-If you wish to sponsor geonapi, do not hesitate to [contact me](mailto:emmanuel.blondel1@gmail.com) 
+If you wish to sponsor geosapi, do not hesitate to [contact me](mailto:emmanuel.blondel1@gmail.com)
+
+Many thanks to the following organizations that have provided fundings for strenghtening the ``geosapi`` package:
+
+<a href="http://www.fao.org/fileadmin/templates/family-farming-decade/images/FAO-IFAD-Logos/FAO-Logo-EN.svg"><img height=200 width=200 src="http://www.fao.org/fileadmin/templates/family-farming-decade/images/FAO-IFAD-Logos/FAO-Logo-EN.svg"></a>
+
 
 ***
 
